@@ -1,0 +1,21 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Cipher {
+  id        Int       @id @default(autoincrement())
+  publicId  String    @unique
+  name      String
+  mapping   Json
+  createdAt DateTime  @default(now())
+  expiresAt DateTime?
+  revokedAt DateTime?
+
+  @@index([expiresAt])
+  @@index([revokedAt])
+}

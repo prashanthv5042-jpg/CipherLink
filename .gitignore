@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Environment variables & local SQLite databases
+.env*
+!.env.example
+*.db
+*.db-journal
+
+# Testing
+coverage/
+
+# Misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
