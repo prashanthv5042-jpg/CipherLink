@@ -183,7 +183,7 @@ git init
 git add .
 git commit -m "Initial commit: CipherLink custom substitution cipher web app"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/cipherlink.git
+git remote add origin https://github.com/prashanthv5042-jpg/CipherLink.git
 git push -u origin main
 ```
 
